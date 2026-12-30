@@ -1,3 +1,7 @@
+[![make.fun · best-curling-game-20261228-2125](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/Gavin3013184557/button-and-broom-curling/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/Gavin3013184557/button-and-broom-curling/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+
 # Button & Broom — Curling
 
 <!-- SPDX-License-Identifier: MIT -->
@@ -8,7 +12,6 @@ from a single static file. No build step, no assets, no network requests.
 ## Play
 
 Open [`game/index.html`](game/index.html) in a desktop browser — that's it.
-
 You are **Red**; the computer plays **Yellow**. Classic match: 4 ends × 8
 stones per team (or pick **Quick**: 2 ends × 4).
 
@@ -16,8 +19,8 @@ stones per team (or pick **Quick**: 2 ends × 4).
 
 | Action | Mouse | Keyboard |
 |---|---|---|
-| Aim | Move mouse | `←` / `→` |
-| Curl (spin) | Mouse wheel | `A` / `D` |
+| Aim | Move mouse | `←`/`→` |
+| Curl (spin) | Mouse wheel | `A`/`D` |
 | Charge & throw | Hold / release button | Hold / release `Space` |
 | Sweep while sliding | Hold button + scrub ahead of the stone | Hold `Space` (broom auto-tracks) |
 | Next end | Click | `Enter` |
